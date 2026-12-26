@@ -1,2 +1,5 @@
 # AdMob
 google.com, pub-2007377267942381, DIRECT, f08c47fec0942fa0
+
+# Liftoff Monetize
+vungle.com, 6acf8d698f0c54b9af53b6e7, DIRECT, c107d686becd2d77
