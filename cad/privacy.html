@@ -18,22 +18,23 @@
 <body>
     <div class="container">
         <h1>Privacy Policy for Emuverse 3D CAD</h1>
-        <p><strong>Last updated: November 20, 2026</strong></p>
+        <p><strong>Last updated: December 30, 2026</strong></p>
 
-        <p>Emuverse 3D CAD (package <code>studio.emuverse.cad3d</code>, listed on Google Play as "Emuverse: SKP, DWG &amp; 3D Viewer") is published by Emuverse Studio (emuverse.studio). This policy explains what the app does with your information. In short: your drawings and files stay on your device unless you choose to back them up to your own Google Drive; the free version shows advertisements; Premium subscribers see no advertisements; and the only data that reaches our own server is what is needed to check subscriptions and the free trial.</p>
+        <p>Emuverse 3D CAD (package <code>studio.emuverse.cad3d</code>, listed on Google Play as "Emuverse: SKP, DWG &amp; 3D Viewer") is published by Emuverse Studio (emuverse.studio). This policy explains what the app does with your information. In short: your drawings and files stay on your device unless you choose to back them up to your own Google Drive; the free version shows advertisements; Premium subscribers see no advertisements; the app sends crash reports and basic usage statistics that never contain your drawings or file names, and you can turn this off; and the only data that reaches our own server is what is needed to check subscriptions and the free trial.</p>
 
         <h2>1. Your Files Stay on Your Device</h2>
-        <p>When you open a drawing (for example SKP, GLB, DWG/DXF, OBJ/STL, 3MF, PDF, images or videos), the app reads it through Android's system file picker and keeps a private copy inside the app's own storage so it can be reopened. Your original file is never changed. Files, scenes, measurements, notes and exported images are processed only on your device and are never uploaded to us or to advertising partners.</p>
+        <p>When you open a drawing (for example SKP, GLB, DWG/DXF, STEP, OBJ/STL, 3MF, PDF, images or videos), the app reads it on your device and keeps a private copy inside its own storage so it can be reopened. Copies of the projects you open and save are also kept in the <strong>Documents/Emuverse 3D CAD</strong> folder of your device, so that your work is not lost if the app is removed. Your original file is never changed. Files, scenes, measurements, notes and exported images are processed only on your device and are never uploaded to us or to advertising partners.</p>
 
         <h2>2. Optional Google Drive Backup</h2>
         <p>If you choose to back up a project, the app asks for permission to use a hidden app folder in <strong>your own</strong> Google Drive (the <code>drive.appdata</code> scope). Only the items you select are uploaded there, directly from your device to your Drive. We cannot see this folder. You can delete these backups in the app or in your Google Drive settings at any time.</p>
 
         <h2>3. Permissions</h2>
         <ul>
-            <li><strong>Camera</strong>: used only when you start the augmented reality (AR) view, through Google Play Services for AR (ARCore). Camera images are processed on the device and are not stored or sent by the app.</li>
-            <li><strong>Internet</strong>: used for advertisements (free version), subscription and free trial checks, and the optional Drive backup.</li>
-            <li><strong>Advertising ID</strong>: used by the advertising partners below in the free version (see section 6).</li>
-            <li><strong>File access</strong>: the app has no broad storage permission. It only sees the files you pick yourself in the system file picker.</li>
+            <li><strong>Camera</strong>: used only when you start an augmented reality (AR) view or design a room with the camera, through Google Play Services for AR (ARCore). Camera images are processed on the device and are not stored or sent by the app.</li>
+            <li><strong>Location</strong>: asked only when you tap the GPS point button in a map drawing. Your position is written into your own drawing on your device and is not sent to us or to anyone else.</li>
+            <li><strong>All files access</strong> (Android 11 and later) or storage access (older versions): optional. It lets you browse and open drawings from any folder in the app's own file list and keep your projects in the Documents folder. The app opens only the files you choose, does not send file lists or contents anywhere, and also works with Android's system file picker if you do not allow it.</li>
+            <li><strong>Internet</strong>: used for advertisements (free version), subscription and free trial checks, crash reports and usage statistics, and the optional Drive backup.</li>
+            <li><strong>Advertising ID</strong>: used by Google for advertisements and their measurement in the free version (see section 6).</li>
         </ul>
 
         <h2>4. Free Trial (Google Sign-In)</h2>
@@ -48,27 +49,29 @@
         <p>Subscriptions are sold through Google Play Billing. Payment details are handled entirely by Google; we never see them. When you buy or restore a subscription, the app sends the purchase token and product name to our server, which asks Google Play whether the subscription is active. The answer is cached on your device. We do not keep a database of purchases. Google's own processing is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
         <h2>6. Advertising (Free Version Only)</h2>
-        <p>The free version of the app shows advertisements. Premium subscribers (including during the free trial) see no advertisements, and the advertising SDK is not started for them. Ads are not shown while you view the built-in sample projects.</p>
-        <p>Ads are served by <strong>Google AdMob</strong>. Through AdMob mediation, ads may also come from <strong>Liftoff Monetize (Vungle)</strong>, <strong>Equativ</strong> and <strong>PubMatic</strong>. To show and measure ads, these companies may collect device information such as the advertising ID, IP address, device model, operating system, language and coarse location derived from the IP address, and how you interact with ads. They process this data under their own privacy policies:</p>
-        <ul>
-            <li>Google: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
-            <li>Liftoff (Vungle): <a href="https://liftoff.io/privacy-policy/">liftoff.io/privacy-policy</a></li>
-            <li>Equativ: <a href="https://equativ.com/end-users-privacy-policy/">equativ.com/end-users-privacy-policy</a></li>
-            <li>PubMatic: <a href="https://pubmatic.com/legal/privacy-policy/">pubmatic.com/legal/privacy-policy</a></li>
-        </ul>
-        <p><strong>Your choices.</strong> In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent through Google's consent message before personalized ads are shown, and you can change your choice at any time in Settings &rarr; "Ad privacy options". Everywhere, you can reset or delete your advertising ID or opt out of personalized ads in your Android settings (Settings &rarr; Google &rarr; Ads). Your drawings, files and their contents are never shared with advertising partners. We do not sell personal data, and the app contains no analytics SDK of its own.</p>
+        <p>The free version of the app shows advertisements. Premium subscribers (including during the free trial) see no advertisements, and the advertising SDK is not started for them. Ads are not shown inside an open project.</p>
+        <p>Ads are served by <strong>Google AdMob</strong>. To show and measure ads, Google and the advertisers that take part in its ad auctions may collect device information such as the advertising ID, IP address, device model, operating system, language and coarse location derived from the IP address, and how you interact with ads. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>.</p>
+        <p><strong>Your choices.</strong> In the European Economic Area, the United Kingdom and Switzerland, the app asks for your consent through Google's consent message before personalized ads are shown, and you can change your choice at any time in Settings &rarr; "Ad privacy options". Everywhere, you can reset or delete your advertising ID or opt out of personalized ads in your Android settings (Settings &rarr; Google &rarr; Ads). Your drawings, files and their contents are never shared with advertising partners. We do not sell personal data for money.</p>
 
-        <h2>7. Data Retention and Deletion</h2>
-        <p>Files and settings on your device are removed when you delete them in the app or uninstall it. Trial records (hashes and trial dates) are kept for as long as the app offers the free trial, to prevent repeat trials. Advertising data is kept by the advertising partners under their own policies. To ask about or request deletion of the records we hold, email <strong>support@emuverse.studio</strong> with the subject "3D CAD Data Request".</p>
+        <h2>7. Crash Reports and Usage Statistics</h2>
+        <p>To find and fix problems, the app uses two Google services, <strong>Firebase Crashlytics</strong> and <strong>Google Analytics for Firebase</strong>:</p>
+        <ul>
+            <li><strong>Crash reports</strong>: the technical error and where it happened in the app's code, app version, device model, Android version, free memory and storage, and a random installation identifier.</li>
+            <li><strong>Usage statistics</strong>: that a feature was used or a file was opened (only its type, such as "dwg", its size as a triangle count and the opening time), app version, device model, language, country derived from the IP address, purchases, and an app installation identifier. In the free version the advertising ID may be used with these statistics.</li>
+        </ul>
+        <p>Drawings, file names, folder names, notes, your precise location, your name and your email address are never included. You can turn both off at any time in Settings &rarr; "Crash reports and usage statistics". In the European Economic Area, the United Kingdom and Switzerland, usage statistics are collected only if you agree in the consent message. Google processes this data for us; see <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+
+        <h2>8. Data Retention and Deletion</h2>
+        <p>The app's private copies and settings are removed when you delete them in the app or uninstall it. Copies in the Documents/Emuverse 3D CAD folder stay on your device until you delete them yourself. Crash reports are kept by Google for 90 days and usage statistics for up to 14 months. Trial records (hashes and trial dates) are kept for as long as the app offers the free trial, to prevent repeat trials. Advertising data is kept by the advertising partners under their own policies. To ask about or request deletion of the records we hold, email <strong>support@emuverse.studio</strong> with the subject "3D CAD Data Request".</p>
         <p><strong>Deleting your account:</strong> in the app go to Menu &rarr; Profile &rarr; Delete account and data. This removes the Google account link and profile details on your phone and all app backups in your Google Drive. Full steps, and how to request deletion without the app, are on the <a href="delete-account.html">account deletion page</a>.</p>
 
-        <h2>8. Children</h2>
+        <h2>9. Children</h2>
         <p>The app is a professional drawing viewer and presentation tool and is not directed to children under 13.</p>
 
-        <h2>9. Changes</h2>
+        <h2>10. Changes</h2>
         <p>If this policy changes, the new version will be published on this page with a new date.</p>
 
-        <h2>10. Contact Us</h2>
+        <h2>11. Contact Us</h2>
         <p>Questions about this policy: <strong>support@emuverse.studio</strong></p>
 
         <div class="footer">
